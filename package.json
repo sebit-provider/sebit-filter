@@ -1,0 +1,8 @@
+﻿{
+  "name": "sebit-plugins",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/tools/hello.echo.js",
+  "scripts": { "build": "tsc -p ." },
+  "devDependencies": { "typescript": "^5.6.3" }
+}
